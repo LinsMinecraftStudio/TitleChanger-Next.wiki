@@ -1,4 +1,4 @@
-## **WARN: The feature only usable in 2.0.3+**
+## **WARN: The features are only usable in 2.0.3+**
 
 # Description
 In TitleChanger-Next 2.0.3, 
