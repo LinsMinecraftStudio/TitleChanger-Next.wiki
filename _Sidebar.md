@@ -1,0 +1,7 @@
+* [Home](Home)
+* Chinese (Simplified)
+  * [开发者API](Dev-API-CN)
+  * [对于制作整合包的设置](ModpackSettings-CN)
+* English (US)
+  * [Developer API](Dev-API)
+  * [Settings for modpacks](ModpackSettings)
