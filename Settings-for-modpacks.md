@@ -30,7 +30,7 @@ TitleChanger-Next 2.0.3版本引入了多项新功能，帮助模组包创作者
 
 **配置选项:**
 - `checkUpdates`: 启用/禁用更新检查(仅Modrinth平台)
-- `modrinthProjectId`: 必须填写您的Modrinth项目ID
+- `modrinthProjectId`: 启用前请必须填写你的Modrinth项目ID
 
 **功能特点:**
 - 当检测到新版本时显示更新提示
@@ -44,7 +44,7 @@ TitleChanger-Next 2.0.3版本引入了多项新功能，帮助模组包创作者
 
 **欢迎文本功能:**
 - 文件位置: `./config/titlechanger/welcome/welcome_screen.txt`
-- 支持多语言(如`welcome_text_zh_CN.txt`对应简体中文)
+- 支持多语言(如`welcome_text_zh_cn.txt`对应简体中文)
 - 丰富的文本格式化选项
 
 ## 欢迎文本格式指南
@@ -79,15 +79,3 @@ TitleChanger-Next 2.0.3版本引入了多项新功能，帮助模组包创作者
 - 直接URL: `https://modrinth.com/mod/titlechanger-next`
 - 可点击文本: `<点击这里;https://modrinth.com/mod/titlechanger-next>`
 - 打开文件夹: `<这里;file://config/titlechanger/welcome>`
-
-## 最佳实践建议
-
-1. **保持更新检查开启**：帮助用户获取最新版本
-2. **设计友好的欢迎文本**：
-   - 包含模组包基本信息
-   - 添加重要链接(如问题反馈渠道)
-   - 使用标题分级提高可读性
-3. **考虑多语言支持**：为国际用户提供本地化版本
-4. **适度使用颜色**：避免过度使用影响可读性
-
-通过合理配置这些功能，您可以显著提升模组包的用户体验和专业度。
