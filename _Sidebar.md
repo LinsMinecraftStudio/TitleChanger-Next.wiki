@@ -1,7 +1,7 @@
 * [Home](Home)
 * Chinese (Simplified)
   * [开发者API](开发者API)
-  * [对于制作整合包的设置](对于制作整合包的设置)
+  * [对于辅助制作整合包的设置](对于辅助制作整合包的设置)
 * English (US)
   * [Developer API](Developer-API)
   * [Settings for modpacks](Settings-for-modpacks)
