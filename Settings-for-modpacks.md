@@ -27,7 +27,7 @@ Here's the content:
 }
 ```
 
-The `modpackName` and `modpackVersion` is used to store the name and the version of the modpack.
+The `modpackName` and `modpackVersion` is used to store the name and the version of the modpack.  
 You can use `%modpackName%` and `%modpackVersion%` to get them (also usable in window title).
 
 ### Update checker
@@ -35,21 +35,21 @@ The `checkUpdates` is used to enable/disable the update checker.
 **Note: you should enter your modrinth project id in the `modrinthProjectId` field before using it.**  
   
 Here's the picture of the notice screen:
-
+  
 ![44ce2050-1ff2-4bea-9dc9-985cb97cd33d](https://github.com/user-attachments/assets/b0a41ac0-f14f-4719-853e-224021601b16)
 
 Users can choose `Yes` or `No`, of course, they can choose `Never show this again`.
 
 ### Welcome Screen
 Sounds similar? Yes, I copied it and improved it in TitleChanger Next.
-
+  
 Someone may say `You just a copier with no idea!`, well, I don't care. 
 
-Here's the picture of welcome screen:
+Here's the picture of welcome screen:  
 ![7bd791b8-d6b1-4b13-ab31-3e2e58bc62c5](https://github.com/user-attachments/assets/93ea66c6-d585-4ceb-9814-235b92cbad0e)
 
 Everything that welcome text can show is in the example welcome text.
-Learn to use!
+**Learn to use!**
 
 Example welcome_text.txt:
 ```
