@@ -1,7 +1,5 @@
-# TitleChanger-Next 2.0.3+ 功能指南
-
 ## 概述
-TitleChanger-Next 2.0.3版本引入了多项新功能，帮助模组包创作者提升用户体验。通过在配置文件夹中添加`resource_settings.json5`文件，您可以启用更新检查和欢迎屏幕等功能。
+TitleChanger-Next 2.0.3版本引入了多项新功能，帮助模组包创作者提升用户体验。通过在配置文件夹中修改`resource_settings.json5`文件，您可以启用更新检查和欢迎屏幕等功能。
 
 ## 功能配置
 
