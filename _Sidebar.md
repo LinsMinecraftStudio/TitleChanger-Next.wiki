@@ -3,5 +3,5 @@
   * [开发者API](开发者API)
   * [对于制作整合包的设置](对于制作整合包的设置)
 * English (US)
-  * [Developer API](API)
+  * [Developer API](Developer-API)
   * [Settings for modpacks](Settings-for-modpacks)
