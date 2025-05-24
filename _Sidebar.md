@@ -4,4 +4,4 @@
   * [对于制作整合包的设置](对于制作整合包的设置)
 * English (US)
   * [Developer API](API)
-  * [Settings for modpacks](ModpackSettings)
+  * [Settings for modpacks](Settings-for-modpacks)
