@@ -42,7 +42,7 @@ Add/Edit `resource_settings.json5` file in the `titlechanger` folder (located in
 - `enableWelcomeScreen`: Enable/disable welcome screen
 
 **Welcome Text Features:**
-- File location: `./config/titlechanger/welcome/welcome_screen.txt`
+- File location: `./config/titlechanger/welcome/welcome_text.txt`
 - Supports multiple languages (e.g. `welcome_text_zh_cn.txt` for Simplified Chinese)
 - Rich text formatting options
 
