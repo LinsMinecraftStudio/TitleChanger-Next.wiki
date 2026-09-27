@@ -2,6 +2,8 @@
 * Chinese (Simplified)
   * [开发者API](开发者API)
   * [对于辅助制作整合包的设置](对于辅助制作整合包的设置)
+  * [欢迎屏幕文本编写指南](欢迎屏幕文本编写指南)
 * English (US)
   * [Developer API](Developer-API)
   * [Settings for modpacks](Settings-for-modpacks)
+  * [Welcome Screen Text Writing Guide](Welcome-Screen-Text-Writing-Guide)
