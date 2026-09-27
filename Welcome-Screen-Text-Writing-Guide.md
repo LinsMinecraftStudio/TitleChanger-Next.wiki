@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> Starting with TitleChanger-Next 2.3.0, the welcome screen uses Markdown.
+> Starting with TitleChanger-Next 2.3.0, the welcome screen uses Markdown.  
 > The legacy format used by earlier versions may no longer render correctly and must be migrated manually.
 
 # Welcome Screen Configuration
